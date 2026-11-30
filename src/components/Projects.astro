@@ -43,7 +43,7 @@ const projects = [
 
     <div class="flex flex-col gap-6">
       {projects.map((project) => (
-        <div class:list={[`project-card project-card--${project.key}`, "bg-surface border border-border border-l-4 border-l-[color:var(--card-accent)] rounded-2xl p-8 sm:p-10 relative overflow-hidden transition-colors duration-300 hover:border-[color:var(--card-accent)] hover:-translate-y-0.5 hover:shadow-lg"]}>
+        <div class:list={[`project-card project-card--${project.key}`, "bg-[color:var(--card-accent-soft)] border border-border border-l-4 border-l-[color:var(--card-accent)] rounded-2xl p-8 sm:p-10 relative overflow-hidden transition-colors duration-300 hover:border-[color:var(--card-accent)] hover:-translate-y-0.5 hover:shadow-lg"]}>
           <div class="flex flex-col lg:grid lg:grid-cols-[1fr_auto] gap-6 items-start">
             <div>
               <div class="inline-flex items-center gap-1.5 text-[11px] font-semibold text-tag-text bg-tag-bg border border-border-mid px-2.5 py-1 rounded-full mb-3 uppercase tracking-wide">
@@ -94,7 +94,7 @@ const projects = [
   .project-card--khipro {
     --card-accent: #904347;
     --card-accent-deep: #7a383c;
-    --card-accent-soft: rgba(144, 67, 71, 0.08);
+    --card-accent-soft: rgba(144, 67, 71, 0.14);
   }
 
   :global([data-actual-theme="dark"]) .project-card--khipro {
@@ -106,7 +106,7 @@ const projects = [
   .project-card--shorolipi {
     --card-accent: #6c5353;
     --card-accent-deep: #594443;
-    --card-accent-soft: rgba(108, 83, 83, 0.08);
+    --card-accent-soft: rgba(108, 83, 83, 0.14);
   }
 
   :global([data-actual-theme="dark"] .project-card--shorolipi) {
