@@ -24,6 +24,11 @@
         "label": "ওয়েবসাইট",
         "icon": "globe",
         "primary": true
+      },
+      {
+        "href": "https://github.com/khiproteam/khipro",
+        "label": "GitHub",
+        "icon": "github"
       }
     ]
   },
