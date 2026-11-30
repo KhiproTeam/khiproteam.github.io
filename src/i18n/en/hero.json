@@ -3,10 +3,23 @@
   "titlePost": "Team",
   "para1": "We are a dedicated developer team working to bring Bengali to smart devices in a smarter form — we are KhiproTeam. We are working on multiple projects to make Bengali more efficient, faster, easier, and accessible for everyone — on devices, websites, writing, and reading.",
   "exploreProjects": "Explore Projects",
-  "starOnGithub": "Star on GitHub",
   "community": "Our Community",
-  "statTools": "Open-source tools",
-  "statContributors": "Core contributors",
-  "statFree": "Free forever",
-  "statPlatforms": "Platforms supported"
+  "stats": [
+    {
+      "value": "17",
+      "label": "Open-source projects"
+    },
+    {
+      "value": "10",
+      "label": "Contributors"
+    },
+    {
+      "value": "4,700+",
+      "label": "Commits"
+    },
+    {
+      "value": "100%",
+      "label": "Free forever"
+    }
+  ]
 }
