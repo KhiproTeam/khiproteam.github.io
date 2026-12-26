@@ -6,20 +6,12 @@
   "community": "Our Community",
   "stats": [
     {
-      "value": "17",
+      "value": "2",
       "label": "Open-source projects"
     },
     {
-      "value": "10",
+      "value": "10+",
       "label": "Contributors"
-    },
-    {
-      "value": "4,700+",
-      "label": "Commits"
-    },
-    {
-      "value": "100%",
-      "label": "Free forever"
     }
   ]
 }
