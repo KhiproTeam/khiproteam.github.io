@@ -1,6 +1,6 @@
 {
   "heading": "কমিউনিটি",
-  "subheading": "আমাদের সাথে যুক্ত হন এবং বাংলা ওপেন সোর্স কমিউনিটির অংশ হোন।",
+  "subheading": "আমাদের সাথে যুক্ত হোন এবং বাংলা ওপেন সোর্স কমিউনিটির অংশ হোন।",
   "items": {
     "github": { "name": "GitHub", "href": "https://github.com/khiproteam", "icon": "github", "description": "আমাদের ওপেন সোর্স রিপোজিটরিগুলো এক্সপ্লোর করুন, সমস্যা রিপোর্ট করুন এবং কোড অবদান রাখুন।", "action": "রিপোজিটরি দেখুন" },
     "facebook": { "name": "Facebook", "href": "https://facebook.com/khiproteam", "icon": "facebook", "description": "আপডেট, ঘোষণা এবং কমিউনিটি আলোচনার জন্য আমাদের ফলো করুন।", "action": "পেজ ফলো করুন" },
